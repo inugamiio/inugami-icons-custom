@@ -1,0 +1,5 @@
+/inugami-icons-custom.iml
+custom-icons.ts
+/dist/
+/.angular/
+/node_modules/
